@@ -2,7 +2,7 @@
 
 ### 🏭 Automation | Instrumentation | Industrial IoT | Industry 4.0
 
-**Together We Innovate For Tomorrow.**
+**Built in India, Innovated in Singapore, Delivered Globally.**
 
 Radiogeet Digital Pvt. Ltd. develops technology-driven solutions for **industrial automation, instrumentation, electrical & electronics, Industrial IoT, AI-enabled systems, and Industry 4.0 applications.**
 
