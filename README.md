@@ -1,265 +1,291 @@
 # ⚙️ Radiogeet Digital Pvt. Ltd.
 
-### 🏭 Automation | Instrumentation | Industrial IoT | Industry 4.0
+### Automation | Instrumentation | Industrial IoT | Digital Solutions
 
 **Built in India, Innovated in Singapore, Delivered Globally.**
 
-Radiogeet Digital Pvt. Ltd. develops technology-driven solutions for **industrial automation, instrumentation, electrical & electronics, Industrial IoT, AI-enabled systems, and Industry 4.0 applications.**
+Radiogeet Digital Pvt. Ltd. is a technology and engineering company delivering innovative solutions in **industrial automation, instrumentation, electrical & electronics, Industrial IoT, digitalization, and research & development**.
+
+We combine engineering expertise, technology, and domain knowledge to develop reliable solutions for modern industrial environments.
 
 ---
 
-## 🚀 What We Do
+## 🚀 Our Expertise
 
 ⚙️ **Industrial Automation**  
-📡 **Field Instrumentation & Sensors**  
-🔌 **Electrical & Electronics Solutions**  
-🤖 **Industrial IoT (IIoT)**  
-☁️ **Cloud & Monitoring Systems**  
-🧠 **AI & Machine Learning**  
+📡 **Instrumentation & Measurement**  
+🔌 **Electrical & Electronic Systems**  
+🤖 **Industrial IoT & Connected Systems**  
+📊 **Monitoring & Data Acquisition**  
+☁️ **Digital & Cloud Solutions**  
+🧠 **AI & Intelligent Systems**  
 🔬 **Research & Development**
 
 ---
 
 ## 🏭 Industries We Serve
 
-- 🏗️ Steel Industries
-- 🧱 Cement Industries
-- ⚡ Power Industries
-- ⛏️ Mining Projects
-- 🚗 Automobile Industries
-- 🏭 Manufacturing Industries
+- Steel & Metals
+- Cement
+- Power & Energy
+- Mining
+- Manufacturing
+- Automotive
+- Process Industries
+- Infrastructure
 
 ---
 
-## 💡 Our Technology Focus
+## 💡 Our Solution Areas
 
-We develop connected industrial solutions combining:
+### ⚙️ Industrial Automation
 
-`Sensors` → `Embedded Systems` → `Industrial Communication` → `IIoT` → `Cloud` → `Monitoring & Analytics`
+Design and development of automation solutions for industrial processes, equipment, and operational requirements.
 
-Our solutions are designed to improve **efficiency, safety, automation, monitoring, and data-driven decision making** in industrial environments.
+### 📡 Instrumentation & Monitoring
 
----
+Measurement, monitoring, and data acquisition solutions for industrial parameters and equipment.
 
-## 🔥 Key Solutions
+### 🤖 Industrial IoT
 
-### 📡 Wireless Industrial Systems
-Wireless solutions for transferring industrial data between field devices and centralized monitoring systems.
+Connected solutions that enable real-time data collection, remote monitoring, equipment visibility, and intelligent decision-making.
 
-### 📊 Central Monitoring Systems
-Centralized platforms for collecting, monitoring and analyzing real-time industrial data.
+### 📊 Centralized Monitoring
 
-### 🌦️ Environment Monitoring
-Monitoring parameters such as wind speed, wind direction, temperature, humidity, rainfall, radiation and air quality.
+Centralized monitoring platforms for collecting, visualizing, and managing operational data from industrial environments.
 
-### ☁️ IIoT & Cloud Monitoring
-Connected industrial systems for collecting, transmitting and managing real-time data from sensors, machines and field devices.
+### ☁️ Digital Solutions
 
-### 🏗️ Industrial Monitoring
-Solutions for equipment health monitoring, process monitoring and industrial automation.
+Development of software platforms, dashboards, data management systems, and connected applications for industrial and commercial requirements.
 
----
+### 🔬 Research & Development
 
-## 📂 Selected Projects & Technology Solutions
-
-### 🏭 Coke Feeding System — UWB Positioning & Industrial Control
-
-An ESP32-S3 based industrial automation system using **UWB positioning** to track a moving shuttle/crane and control material discharge according to configurable setpoints.
-
-**Key Technologies:**
-- ESP32-S3
-- UWB Positioning
-- RS485 / Modbus RTU
-- Industrial Digital Output
-- ESP-NOW Telemetry
-- Wi-Fi
-- Web Dashboard
-- OTA Firmware Updates
-- Real-Time Monitoring
-
-The system integrates UWB tracking, industrial relay control, Modbus RTU communication and a web-based monitoring interface. :contentReference[oaicite:2]{index=2}
+Our R&D team focuses on developing innovative and application-oriented solutions based on specific customer and industry requirements.
 
 ---
 
-### 🏗️ EOT Crane Monitoring & Positioning
+## 📂 Key Projects & Solutions
 
-Industrial positioning and monitoring solutions for EOT crane applications using **UWB-based real-time tracking, embedded controllers and monitoring interfaces**.
+### 🏗️ Coke Feeding & Material Handling System
 
-**Technology Focus:**
+A specialized automation solution developed for material handling and process operations.
 
-`UWB` • `ESP32` • `Real-Time Positioning` • `Industrial IoT` • `Monitoring`
+**Key Capabilities:**
 
----
-
-### ⚙️ Motor & Bearing Health Monitoring
-
-Industrial monitoring solutions designed to collect equipment parameters and support **condition monitoring and preventive maintenance**.
-
-**Technology Focus:**
-
-`Sensors` • `Embedded Systems` • `Data Acquisition` • `IIoT` • `Monitoring`
+- Automated process control
+- Position and process monitoring
+- Operator interface
+- Equipment status monitoring
+- Communication with field devices
+- Real-time operational data
 
 ---
 
-### 🔋 Transformer Health Monitoring
+### 🏗️ EOT Crane Monitoring System
 
-Connected monitoring solutions for collecting important transformer operating parameters and providing centralized visibility.
+A comprehensive monitoring solution designed for crane operations and equipment visibility.
 
-**Technology Focus:**
+**Key Capabilities:**
 
-`Sensors` • `Industrial Communication` • `Data Logging` • `Remote Monitoring`
+- Real-time position monitoring
+- Equipment status monitoring
+- Operational data acquisition
+- Centralized visualization
+- Event and status monitoring
+- Industrial communication
+
+---
+
+### ⚙️ Motor & Bearing Monitoring
+
+A condition-monitoring solution designed to support equipment health assessment and preventive maintenance.
+
+**Key Capabilities:**
+
+- Equipment parameter monitoring
+- Condition assessment
+- Data acquisition
+- Operational alerts
+- Historical data analysis
+- Remote monitoring
+
+---
+
+### 🔋 Transformer Monitoring
+
+A monitoring solution for collecting and analyzing important transformer operating parameters.
+
+**Key Capabilities:**
+
+- Parameter monitoring
+- Data acquisition
+- Equipment status
+- Alerts and notifications
+- Remote visibility
+- Historical analysis
 
 ---
 
 ### 🚰 Pump Room Automation
 
-Automation and monitoring solutions for industrial pump-room operations with centralized control and status monitoring.
+Automation and monitoring solutions for pump-room operations.
 
-**Technology Focus:**
+**Key Capabilities:**
 
-`Industrial Automation` • `Control Systems` • `Sensors` • `Remote Monitoring`
-
----
-
-### 💧 Wireless Water Level Monitoring
-
-Wireless monitoring solutions for remotely measuring and transmitting water-level information from field locations.
-
-**Technology Focus:**
-
-`Wireless Communication` • `Sensors` • `Embedded Systems` • `IIoT`
+- Automated control
+- Equipment status monitoring
+- Parameter monitoring
+- Alarm management
+- Remote operation
+- Centralized supervision
 
 ---
 
-### 📡 Industrial Wireless Data Transfer
+### 💧 Water Level Monitoring
 
-Wireless communication solutions for transferring field data between industrial devices and centralized monitoring systems.
+Remote monitoring solutions for measuring and tracking water levels across field locations.
 
-**Technology Focus:**
+**Key Capabilities:**
 
-`Wireless Communication` • `Embedded Systems` • `Industrial IoT` • `Data Acquisition`
+- Continuous monitoring
+- Remote data transmission
+- Centralized visualization
+- Alerts and notifications
+- Historical data
+
+---
+
+### 📡 Wireless Industrial Communication
+
+Reliable communication solutions for transferring operational data between field equipment and centralized systems.
+
+**Key Capabilities:**
+
+- Wireless data transmission
+- Field device connectivity
+- Remote monitoring
+- Data acquisition
+- Centralized communication
 
 ---
 
 ### 🛡️ Industrial Gas Monitoring
 
-Industrial monitoring solutions for detecting and monitoring gas-related parameters to support safer industrial environments.
+Monitoring solutions designed to detect and track gas-related parameters in industrial environments.
 
-**Technology Focus:**
+**Key Capabilities:**
 
-`Gas Sensors` • `Embedded Systems` • `Industrial Monitoring` • `IoT`
+- Continuous monitoring
+- Alarm generation
+- Data logging
+- Remote visibility
+- Safety-oriented monitoring
 
 ---
 
 ## 💻 Software & Digital Solutions
 
-Alongside industrial systems, we develop software platforms and applications for **web-based monitoring, data management, automation interfaces and digital services**.
+We also develop software applications and digital platforms that support industrial operations and business processes.
 
 ### 🌐 Web Applications
 
-Development of modern web applications, dashboards and management platforms integrating frontend interfaces, backend services and databases.
+Modern web-based applications for:
 
-**Technology Focus:**
+- Monitoring
+- Data visualization
+- Management systems
+- Reporting
+- Administration
+- Operational dashboards
 
-`React.js` • `Node.js` • `REST APIs` • `JavaScript` • `Database`
+### 📊 Data & Monitoring Platforms
 
-### 🛒 E-Commerce Platform
+Digital platforms for collecting, processing, visualizing, and managing real-time operational information.
 
-Development of a full-stack e-commerce platform covering modern web interfaces, backend services, product management and database integration.
+---
 
-**Technology Focus:**
+## 🧩 Technology & Engineering Capabilities
 
-`React.js` • `Node.js` • `Express.js` • `REST APIs` • `Database`
+### Automation
+`PLC` `SCADA` `Control Systems` `Process Automation`
 
-### 📰 IndustrialTimes.in
+### Instrumentation
+`Sensors` `Measurement` `Data Acquisition` `Condition Monitoring`
 
-A digital industrial and technology platform providing web-based content and information services.
+### Communication
+`Industrial Networks` `Ethernet` `Serial Communication` `Wireless Communication`
 
-🌐 https://industrialtimes.in
+### Software
+`Web Applications` `Backend Systems` `APIs` `Database Systems`
+
+### Digitalization
+`Industrial IoT` `Remote Monitoring` `Data Analytics` `Cloud Solutions`
 
 ---
 
 ## 🔬 Research & Development
 
-Our R&D activities focus on developing practical technology solutions according to industrial requirements and standards.
+Our R&D activities focus on developing practical and scalable solutions for emerging industrial requirements.
 
 ### Key R&D Areas
 
-- 🤖 Industrial IoT
-- ⚙️ Industrial Automation
-- 📡 Instrumentation
-- 🔧 Embedded Systems
-- 📶 Wireless Communication
-- 🏭 Industrial Monitoring
-- 🧠 AI & Machine Learning
-- ☁️ Cloud-Based Solutions
-- 📊 Real-Time Data Analytics
-- 🔗 Hardware & Software Integration
-
----
-
-## 🧩 Technology Stack
-
-**Embedded & Control**
-
-`ESP32` `ESP32-S3` `ARM` `Embedded C` `UWB` `PLC`
-
-**Industrial Communication**
-
-`TCP/IP` `Ethernet` `RS485` `UART` `UDP` `Modbus RTU` `ESP-NOW`
-
-**Web & Software**
-
-`React.js` `Node.js` `Express.js` `JavaScript` `Python`
-
-**Database**
-
-`Oracle` `MySQL` `SQL`
-
-**Infrastructure**
-
-`Linux` `Nginx` `PM2` `VPS` `Git` `GitHub`
+- Industrial Automation
+- Industrial IoT
+- Instrumentation
+- Embedded & Control Systems
+- Industrial Communication
+- Remote Monitoring
+- Data Acquisition
+- Digitalization
+- Intelligent Monitoring
+- AI & Machine Learning
+- Cloud-Based Solutions
 
 ---
 
 ## 🌍 Our Approach
 
-We combine **industrial engineering, embedded technology, software development and IoT connectivity** to create practical solutions for real-world industrial environments.
+We follow an integrated approach to solve complex industrial challenges:
 
-`Industrial Problem`
-        ↓
-`Engineering & R&D`
-        ↓
-`Embedded System`
-        ↓
-`Industrial Communication`
-        ↓
-`IIoT Platform`
-        ↓
-`Monitoring & Analytics`
-        ↓
-`Industrial Decision Making`
+**Understand → Design → Develop → Integrate → Test → Deploy → Support**
+
+Our objective is to deliver solutions that improve:
+
+- ⚡ Operational Efficiency
+- 📊 Data Visibility
+- 🛡️ Safety
+- 🔧 Equipment Reliability
+- 🤖 Automation
+- 📈 Productivity
+- 🌐 Connectivity
 
 ---
 
-## 🌐 Website
+## 🤝 Why Radiogeet?
 
-🌍 [Radiogeet Digital](https://radiogeet.com/)
+- Engineering-driven approach
+- Industry-focused solutions
+- Customized system development
+- Strong R&D capabilities
+- Hardware and software integration
+- End-to-end solution development
+- Focus on reliability and scalability
 
 ---
 
-## 📫 Contact
+## 🌐 Connect With Us
 
-📧 **info@radiogeet.com**  
-📧 **sales@radiogeet.com**
+🌍 **Website:** https://radiogeet.com/
 
-📱 **+91 790 345 1885**  
-📱 **+91 709 127 3304**
+📧 **Email:** info@radiogeet.com  
+📧 **Sales:** sales@radiogeet.com
 
 📍 **Jamshedpur, Jharkhand, India 🇮🇳**
 
 ---
 
-### 🚀 Together We Innovate For Tomorrow
+## 🚀 Our Vision
 
-⭐ Explore our repositories and industrial technology projects.
+To develop innovative technology solutions that help industries become **more connected, efficient, intelligent, and sustainable**.
+
+### **Together We Innovate For Tomorrow.**
