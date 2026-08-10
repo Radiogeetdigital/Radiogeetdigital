@@ -288,4 +288,4 @@ Our objective is to deliver solutions that improve:
 
 To develop innovative technology solutions that help industries become **more connected, efficient, intelligent, and sustainable**.
 
-### **Together We Innovate For Tomorrow.**
+### **Built in India, Innovated in Singapore, Delivered Globally.**
